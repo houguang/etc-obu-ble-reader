@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产物（含真实设备地址 / 卡号，务必不要提交）
+*.log
+frames*.txt
+etc_obu_gui.log
+obu_watch.log
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
