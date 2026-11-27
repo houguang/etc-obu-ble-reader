@@ -6,6 +6,15 @@
 
 ![界面截图](docs/screenshot.png)
 
+## 下载即用（推荐，不用装 Python）
+
+到 [Releases](https://github.com/houguang/etc-obu-ble-reader/releases/latest) 下载 `etc-obu-ble-reader-*-exe.zip`，解压后：
+
+- **`ETC-OBU-Reader.exe`** —— 双击就能用（首次运行 Windows 会提示「已保护你的电脑」，点「更多信息」→「仍要运行」；exe 未签名属正常）
+- **`ETC-OBU-CLI.exe`** —— 命令行版，用法同下面的 `etc_obu_reader.py`
+
+包里带一份 `使用说明.txt`，图文步骤都在里面。
+
 ## 功能
 
 - **图形界面**（`etc_obu_gui.py`）：扫描设备 → 连接 → 读取全部 / 单项读取 → 结果面板 + 十六进制通信日志
@@ -21,6 +30,8 @@
 ```bash
 pip install bleak
 ```
+
+从源码跑或自己打包 exe，执行 `build_exe.ps1` 即可（需要 `pip install pyinstaller`）。
 
 ## 使用
 

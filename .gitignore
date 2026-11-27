@@ -11,6 +11,11 @@ frames*.txt
 etc_obu_gui.log
 obu_watch.log
 
+# 打包产物（走 Release 附件，不进版本库）
+build/
+dist/
+*.spec
+
 # 系统与编辑器
 .DS_Store
 Thumbs.db

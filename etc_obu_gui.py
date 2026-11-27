@@ -12,6 +12,7 @@ ETC OBU 蓝牙读取 —— 图形界面
 import asyncio
 import os
 import queue
+import sys
 import threading
 import tkinter as tk
 from tkinter import ttk, scrolledtext
@@ -29,7 +30,10 @@ PROFILES = {
 GAP_SVC = ("00001800-0000-1000-8000-00805f9b34fb",
            "00001801-0000-1000-8000-00805f9b34fb")
 
-LOG_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "etc_obu_gui.log")
+LOG_FILE = os.path.join(
+    os.path.dirname(sys.executable) if getattr(sys, "frozen", False)
+    else os.path.dirname(os.path.abspath(__file__)),
+    "etc_obu_gui.log")
 
 
 # --------------------------------------------------------------- 后台线程
